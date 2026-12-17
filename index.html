@@ -127,6 +127,10 @@ img{max-width:100%; display:block;}
   display:flex; align-items:center; justify-content:center;
 }
 #gate .gate-bg{ position:absolute; inset:0; }
+#gate .lattice-bg{
+  background-image:
+    radial-gradient(circle at 2px 2px, rgba(184,148,90,0.28) 1.4px, transparent 1.5px);
+}
 #gate .gate-content{
   position:relative; z-index:950; text-align:center; padding:32px;
   transition:opacity .9s var(--ease), transform .9s var(--ease);
@@ -137,20 +141,22 @@ img{max-width:100%; display:block;}
   font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:400;
   font-size:1.1rem; letter-spacing:.06em; color:var(--blue-ink);
 }
+#gate .monogram{ color:#8F7242; }
+#gate .eyebrow{ color:#8E7142; }
 .gate-names{
   font-family:'Cormorant Garamond', serif; font-weight:500;
-  font-size:clamp(2.3rem, 8.5vw, 3.2rem); color:#352D2E; margin:22px 0 8px;
+  font-size:clamp(2.3rem, 8.5vw, 3.2rem); color:#433626; margin:22px 0 8px;
   letter-spacing:.02em;
 }
-.gate-sub{ font-size:.82rem; font-weight:500; letter-spacing:.28em; color:#352D2E; text-transform:uppercase; margin-bottom:36px;}
+.gate-sub{ font-size:.82rem; font-weight:500; letter-spacing:.28em; color:#5C4B34; text-transform:uppercase; margin-bottom:36px;}
 
 .enter-btn{
-  appearance:none; border:1.5px solid var(--blue-ink); background:rgba(255,255,255,.35);
-  color:var(--blue-ink); font-family:'Jost',sans-serif; font-weight:500; font-size:.8rem;
+  appearance:none; border:1.5px solid #8E7142; background:rgba(255,255,255,.42);
+  color:#6B532F; font-family:'Jost',sans-serif; font-weight:500; font-size:.8rem;
   letter-spacing:.26em; text-transform:uppercase; padding:16px 38px;
-  border-radius:999px; cursor:pointer; transition:background .5s var(--ease), color .5s var(--ease), letter-spacing .5s var(--ease);
+  border-radius:999px; cursor:pointer; transition:background .5s var(--ease), border-color .5s var(--ease), color .5s var(--ease), letter-spacing .5s var(--ease);
 }
-.enter-btn:hover{ background:var(--blue-deep); color:#FFFFFF; letter-spacing:.34em; }
+.enter-btn:hover{ background:#B8945A; border-color:#B8945A; color:#FFFFFF; letter-spacing:.34em; }
 .enter-btn:focus-visible{ outline:2px solid var(--gold); outline-offset:4px; }
 
 .curtain{
@@ -486,28 +492,28 @@ footer.site-footer{
     <svg viewBox="0 0 400 900" preserveAspectRatio="none" width="100%" height="100%">
       <defs>
         <linearGradient id="curtainGradL" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#F7EBED"/>
-          <stop offset="45%" stop-color="#E9CCD0"/>
-          <stop offset="100%" stop-color="#DCB3B9"/>
+          <stop offset="0%" stop-color="#FAF4E8"/>
+          <stop offset="45%" stop-color="#F3E6D1"/>
+          <stop offset="100%" stop-color="#EAD7B7"/>
         </linearGradient>
       </defs>
       <rect width="400" height="900" fill="url(#curtainGradL)"/>
-      <path d="M0,0 C 140,120 60,260 180,380 C 80,520 160,660 40,900 L0,900 Z" fill="#FFFFFF" opacity="0.18"/>
-      <path d="M400,0 C 260,140 340,300 240,420 C 320,560 250,700 380,900 L400,900 Z" fill="#FFFFFF" opacity="0.14"/>
+      <path d="M0,0 C 140,120 60,260 180,380 C 80,520 160,660 40,900 L0,900 Z" fill="#FFFFFF" opacity="0.26"/>
+      <path d="M400,0 C 260,140 340,300 240,420 C 320,560 250,700 380,900 L400,900 Z" fill="#FFFFFF" opacity="0.20"/>
     </svg>
   </div>
   <div class="curtain right" aria-hidden="true">
     <svg viewBox="0 0 400 900" preserveAspectRatio="none" width="100%" height="100%">
       <defs>
         <linearGradient id="curtainGradR" x1="1" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#F7EBED"/>
-          <stop offset="45%" stop-color="#E9CCD0"/>
-          <stop offset="100%" stop-color="#DCB3B9"/>
+          <stop offset="0%" stop-color="#FAF4E8"/>
+          <stop offset="45%" stop-color="#F3E6D1"/>
+          <stop offset="100%" stop-color="#EAD7B7"/>
         </linearGradient>
       </defs>
       <rect width="400" height="900" fill="url(#curtainGradR)"/>
-      <path d="M400,0 C 260,120 340,260 220,380 C 320,520 240,660 360,900 L400,900 Z" fill="#FFFFFF" opacity="0.18"/>
-      <path d="M0,0 C 140,140 60,300 160,420 C 80,560 150,700 20,900 L0,900 Z" fill="#FFFFFF" opacity="0.14"/>
+      <path d="M400,0 C 260,120 340,260 220,380 C 320,520 240,660 360,900 L400,900 Z" fill="#FFFFFF" opacity="0.26"/>
+      <path d="M0,0 C 140,140 60,300 160,420 C 80,560 150,700 20,900 L0,900 Z" fill="#FFFFFF" opacity="0.20"/>
     </svg>
   </div>
 
